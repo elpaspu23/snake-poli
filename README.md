@@ -12,7 +12,7 @@ Una serpiente con ojos y colores RGB recorre un tablero de **20 × 20** celdas, 
 | --- | --- | --- |
 | ![Inicio](docs/capturas/captura1.png) | ![Juego](docs/capturas/captura2.png) | ![Fin](docs/capturas/captura3.png) |
 
-**Video demo:** [Ver video](PON_AQUI_EL_LINK_DEL_VIDEO)
+
 
 ## Cómo ejecutarlo
 
